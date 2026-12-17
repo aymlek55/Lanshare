@@ -17,3 +17,5 @@ dist/
 *.apk
 *.exe
 !vendor/wget.exe
+!downloads/LanShare.apk
+!downloads/LanShare.exe

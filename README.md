@@ -9,6 +9,8 @@ browse what it shares and download it with `wget`). Everything stays on your loc
 | `LanShare.apk` | Android phone or tablet | Android 7.0 or newer, 64-bit ARM (nearly every phone since 2017) |
 | `LanShare.exe` | Windows PC | Windows 10 or 11, 64-bit. No install; one administrator confirmation the first time you share (see below) |
 
+Ready-made files are in [`downloads/`](downloads/), with their versions and checksums.
+
 This is version 1.1: `LanShare.apk` is 1.1.1 and `LanShare.exe` is 1.1.0. The APK is signed with the same key as
 1.0.0, so Android installs it as an update. The EXE unpacks into its own `1.1.0` folder next to the old `1.0.0`
 one; delete the old folder whenever you like.
