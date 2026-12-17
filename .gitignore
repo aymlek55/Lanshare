@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# The signing key is personal. Anyone who has it can sign updates that Android installs over LanShare.
+# build_apk.py creates one in android/signing/ on first use; keep it out of the repository.
+android/signing/
+*.keystore
+*.jks
+*.p12
+
+# Build output
+build/
+build-android/
+dist/
+*.class
+*.apk
+*.exe
+!vendor/wget.exe

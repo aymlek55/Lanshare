@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>LanShare</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="logo" id="logo"></div>
+    <h1>LanShare</h1>
+  </header>
+
+  <main id="screens">
+    <section id="screen-share" class="screen"></section>
+    <section id="screen-download" class="screen"></section>
+  </main>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab" data-tab="share" id="tab-share"><span class="ico"></span><span>Share</span></button>
+    <button class="tab" data-tab="download" id="tab-download"><span class="ico"></span><span>Download</span></button>
+  </nav>
+
+  <div id="picker" class="overlay" hidden>
+    <div class="pbar">
+      <button class="icon-btn" id="picker-back" aria-label="Back"></button>
+      <div class="ptitle" id="picker-title"></div>
+    </div>
+    <div class="crumbs" id="picker-crumbs"></div>
+    <div class="psearch">
+      <span class="sicon" id="picker-search-icon"></span>
+      <input id="picker-search" type="search" placeholder="Search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search">
+      <button class="icon-btn" id="picker-search-clear" type="button" aria-label="Clear search" hidden></button>
+    </div>
+    <div class="plist" id="picker-list"></div>
+    <div class="pfoot"><button class="btn primary wide" id="picker-ok"></button></div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="app.js"></script>
+<script src="share.js"></script>
+<script src="download.js"></script>
+</body>
+</html>

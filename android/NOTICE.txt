@@ -1,0 +1,19 @@
+LanShare for Android 1.1.1
+
+This app bundles two programs and runs them as separate processes. They keep their own licenses.
+
+  * CPython 3.13 (PSF License)                       https://www.python.org/
+    A static aarch64 build (musl libc) from python-build-standalone,
+    https://github.com/astral-sh/python-build-standalone, release 20261201, used unmodified and stripped.
+    Its standard library is shipped as one zip of the unmodified compiled modules.
+
+  * GNU Wget 1.21.4 (GPL-3.0-or-later)               https://www.gnu.org/software/wget/
+    Built unmodified from the Ubuntu 24.04 source package "wget 1.21.4-1ubuntu4.5" with zig cc
+    (target aarch64-linux-musl), statically linked, configured with:
+      --without-ssl --disable-nls --disable-iri --without-libpsl --without-zlib --disable-pcre
+      --disable-pcre2 --without-libuuid --disable-ntlm --without-metalink
+    The complete corresponding source is available from the Ubuntu archive (apt source wget) and from
+    https://ftp.gnu.org/gnu/wget/ , and it is included in the third_party folder of LanShare's source.
+    The license text is in wget-COPYING.txt next to this file.
+
+LanShare's own code is the app's Java, JavaScript and Python; its source is delivered with the app.
